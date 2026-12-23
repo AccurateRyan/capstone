@@ -1,0 +1,8 @@
+<group name="capstone_deception,">
+  <rule id="100186" level="5">
+    <decoded_as>json</decoded_as>
+    <field name="event_id" type="pcre2">^capstone\.cowrie\.login_failed$</field>
+    <description>Capstone Cowrie failed SSH login</description>
+    <group>authentication_failed,</group>
+  </rule>
+</group>
