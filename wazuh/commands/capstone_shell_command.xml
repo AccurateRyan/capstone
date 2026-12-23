@@ -1,0 +1,7 @@
+<group name="capstone_deception,">
+  <rule id="100187" level="5">
+    <decoded_as>json</decoded_as>
+    <field name="event_id" type="pcre2">^capstone\.cowrie\.command$</field>
+    <description>Capstone Cowrie post-login shell command</description>
+  </rule>
+</group>
