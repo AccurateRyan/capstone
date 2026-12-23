@@ -1,0 +1,27 @@
+<group name="capstone_deception,">
+  <rule id="100181" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="event_id" type="pcre2">^capstone\.cowrie\.evidence$</field>
+    <description>Capstone Cowrie session evidence</description>
+  </rule>
+  <rule id="100182" level="5">
+    <if_sid>100181</if_sid>
+    <field name="stage" type="pcre2">^decoy_reference$</field>
+    <description>Capstone Cowrie decoy file reference</description>
+  </rule>
+  <rule id="100183" level="5">
+    <decoded_as>json</decoded_as>
+    <field name="event_id" type="pcre2">^capstone\.honeytoken\.hosted$</field>
+    <description>Capstone hosted honeytoken activation</description>
+  </rule>
+  <rule id="100184" level="7">
+    <if_sid>100183</if_sid>
+    <field name="correlation" type="pcre2">^linked$</field>
+    <description>Capstone hosted honeytoken activation linked to a Cowrie session</description>
+  </rule>
+  <rule id="100185" level="5">
+    <if_sid>100183</if_sid>
+    <field name="correlation" type="pcre2">^ambiguous$</field>
+    <description>Capstone hosted honeytoken activation with multiple candidate sessions</description>
+  </rule>
+</group>
