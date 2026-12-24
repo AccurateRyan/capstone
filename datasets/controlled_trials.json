@@ -1,0 +1,386 @@
+[
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 0,
+    "expected_correlations": [],
+    "http_statuses": [],
+    "passed": true,
+    "receiver_records": [],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "read_only-1"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 1,
+    "expected_correlations": [
+      "linked"
+    ],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 1,
+        "correlation": "linked",
+        "repeated": false
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "single_candidate-1"
+  },
+  {
+    "eligible_reference_sessions": 0,
+    "expected_activation_rows": 1,
+    "expected_correlations": [
+      "unmatched"
+    ],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 0,
+        "correlation": "unmatched",
+        "repeated": false
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "no_candidate-1"
+  },
+  {
+    "eligible_reference_sessions": 2,
+    "expected_activation_rows": 1,
+    "expected_correlations": [
+      "ambiguous"
+    ],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 2,
+        "correlation": "ambiguous",
+        "repeated": false
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "two_candidates-1"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 2,
+    "expected_correlations": [
+      "linked",
+      "linked"
+    ],
+    "http_statuses": [
+      204,
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 1,
+        "correlation": "linked",
+        "repeated": false
+      },
+      {
+        "candidate_count": 1,
+        "correlation": "linked",
+        "repeated": true
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "repeat_activation-1"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 0,
+    "expected_correlations": [],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "unknown_token-1"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 0,
+    "expected_correlations": [],
+    "http_statuses": [
+      400
+    ],
+    "passed": true,
+    "receiver_records": [],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "malformed_request-1"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 0,
+    "expected_correlations": [],
+    "http_statuses": [],
+    "passed": true,
+    "receiver_records": [],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "read_only-2"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 1,
+    "expected_correlations": [
+      "linked"
+    ],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 1,
+        "correlation": "linked",
+        "repeated": false
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "single_candidate-2"
+  },
+  {
+    "eligible_reference_sessions": 0,
+    "expected_activation_rows": 1,
+    "expected_correlations": [
+      "unmatched"
+    ],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 0,
+        "correlation": "unmatched",
+        "repeated": false
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "no_candidate-2"
+  },
+  {
+    "eligible_reference_sessions": 2,
+    "expected_activation_rows": 1,
+    "expected_correlations": [
+      "ambiguous"
+    ],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 2,
+        "correlation": "ambiguous",
+        "repeated": false
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "two_candidates-2"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 2,
+    "expected_correlations": [
+      "linked",
+      "linked"
+    ],
+    "http_statuses": [
+      204,
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 1,
+        "correlation": "linked",
+        "repeated": false
+      },
+      {
+        "candidate_count": 1,
+        "correlation": "linked",
+        "repeated": true
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "repeat_activation-2"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 0,
+    "expected_correlations": [],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "unknown_token-2"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 0,
+    "expected_correlations": [],
+    "http_statuses": [
+      400
+    ],
+    "passed": true,
+    "receiver_records": [],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "malformed_request-2"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 0,
+    "expected_correlations": [],
+    "http_statuses": [],
+    "passed": true,
+    "receiver_records": [],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "read_only-3"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 1,
+    "expected_correlations": [
+      "linked"
+    ],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 1,
+        "correlation": "linked",
+        "repeated": false
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "single_candidate-3"
+  },
+  {
+    "eligible_reference_sessions": 0,
+    "expected_activation_rows": 1,
+    "expected_correlations": [
+      "unmatched"
+    ],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 0,
+        "correlation": "unmatched",
+        "repeated": false
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "no_candidate-3"
+  },
+  {
+    "eligible_reference_sessions": 2,
+    "expected_activation_rows": 1,
+    "expected_correlations": [
+      "ambiguous"
+    ],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 2,
+        "correlation": "ambiguous",
+        "repeated": false
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "two_candidates-3"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 2,
+    "expected_correlations": [
+      "linked",
+      "linked"
+    ],
+    "http_statuses": [
+      204,
+      204
+    ],
+    "passed": true,
+    "receiver_records": [
+      {
+        "candidate_count": 1,
+        "correlation": "linked",
+        "repeated": false
+      },
+      {
+        "candidate_count": 1,
+        "correlation": "linked",
+        "repeated": true
+      }
+    ],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "repeat_activation-3"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 0,
+    "expected_correlations": [],
+    "http_statuses": [
+      204
+    ],
+    "passed": true,
+    "receiver_records": [],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "unknown_token-3"
+  },
+  {
+    "eligible_reference_sessions": 1,
+    "expected_activation_rows": 0,
+    "expected_correlations": [],
+    "http_statuses": [
+      400
+    ],
+    "passed": true,
+    "receiver_records": [],
+    "source": "controlled_local_http",
+    "ssh_references": "generated_cowrie_fixture",
+    "trial": "malformed_request-3"
+  }
+]

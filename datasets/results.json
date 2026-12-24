@@ -1,0 +1,83 @@
+{
+  "honeytoken": {
+    "trials": 21,
+    "passed": 21,
+    "http_requests": 21,
+    "receiver_activation_rows": 15,
+    "correlations": {
+      "linked": 9,
+      "unmatched": 3,
+      "ambiguous": 3
+    }
+  },
+  "triage": {
+    "train_sessions": 566,
+    "holdout_sessions": 13,
+    "train_events": 1696,
+    "holdout_events": 65,
+    "train_positive": 2,
+    "holdout_positive": 10,
+    "methods": {
+      "record_only": {
+        "units": 0,
+        "selected": 0,
+        "captured": 0,
+        "available": 10,
+        "mean_units": 0.0,
+        "mean_return": 0.0,
+        "precision": null,
+        "recall": 0.0
+      },
+      "original_fixed_rules": {
+        "units": 10,
+        "selected": 10,
+        "captured": 10,
+        "available": 10,
+        "mean_units": 0.7692,
+        "mean_return": 3.5,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "deployed_synthetic_q": {
+        "units": 10,
+        "selected": 10,
+        "captured": 10,
+        "available": 10,
+        "mean_units": 0.7692,
+        "mean_return": 3.5,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "archive_trained_q": {
+        "units": 20,
+        "selected": 10,
+        "captured": 10,
+        "available": 10,
+        "mean_units": 1.5385,
+        "mean_return": 2.8846,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "transfer_stage_rule": {
+        "units": 10,
+        "selected": 10,
+        "captured": 10,
+        "available": 10,
+        "mean_units": 0.7692,
+        "mean_return": 3.5,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "explicit_transfer_metadata_rule": {
+        "units": 10,
+        "selected": 10,
+        "captured": 10,
+        "available": 10,
+        "mean_units": 0.7692,
+        "mean_return": 3.5,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  }
+}
